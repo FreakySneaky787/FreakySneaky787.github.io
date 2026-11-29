@@ -54,7 +54,7 @@
 </aside>
 
 <main id="main" class="content">
-  <p>SOS Bridge is the free app <a href="https://usebottles.com">Bottles</a> with Wine, set up so you don't have to know either: double-click a downloaded <code>.exe</code> or <code>.msi</code> file (or right-click → “Run with SOS Bridge”), and the program installs and opens. Wine doesn't run every Windows program. Your program isn't listed? It may still work – try it, then <a href="#report">tell us how it went</a>. Last updated: 26 November 2026 (Simple OS 1.2).</p>
+  <p>SOS Bridge is the free app <a href="https://usebottles.com">Bottles</a> with Wine, set up so you don't have to know either: double-click a downloaded <code>.exe</code> or <code>.msi</code> file (or right-click → “Run with SOS Bridge”), and the program installs and opens. Wine doesn't run every Windows program. Your program isn't listed? It may still work – try it, then <a href="#report">tell us how it went</a>. Last updated: 29 November 2026 (Simple OS 1.2).</p>
 
   <h2 id="tested">Tested programs</h2>
   <p><strong>Works</strong> means it installs, starts and does its job. <strong>Starts</strong> means it installs and opens, but its main job wasn't checked yet. A dash means it hasn't been tested yet.</p>
@@ -73,15 +73,24 @@
       <tr><th style="white-space:normal">LibreOffice ¹<br><span class="sub small">26.8.3 · .msi · office suite</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">Writer: text to PDF</td><td class="yes">Yes</td><td class="yes"><strong>Works</strong></td></tr>
       <tr><th style="white-space:normal">Python<br><span class="sub small">3.14.10 · programming</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">IDLE: a script writes a file</td><td class="part">Partly ²</td><td class="yes"><strong>Works</strong></td></tr>
       <tr><th style="white-space:normal">DB Browser for SQLite<br><span class="sub small">3.13.1 · with Visual C++ 2015–2022 · database</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">open a database</td><td class="yes">Yes</td><td class="yes"><strong>Works</strong></td></tr>
-      <tr><th style="white-space:normal">VLC ¹<br><span class="sub small">3.0.24 · media player</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">–</td><td class="yes">Yes</td><td class="part"><strong>Starts</strong></td></tr>
-      <tr><th style="white-space:normal">Audacity ¹<br><span class="sub small">4.0.2 · .msi · audio editor</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">–</td><td class="yes">Yes</td><td class="part"><strong>Starts</strong></td></tr>
+      <tr><th style="white-space:normal">VLC ¹<br><span class="sub small">3.0.24 · media player</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">play a video file</td><td class="yes">Yes</td><td class="yes"><strong>Works</strong></td></tr>
+      <tr><th style="white-space:normal">Audacity ¹<br><span class="sub small">4.0.2 · .msi · audio editor</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">import an audio file</td><td class="yes">Yes</td><td class="yes"><strong>Works</strong></td></tr>
+      <tr><th style="white-space:normal">Firefox ¹<br><span class="sub small">full installer · web browser · the first start takes about 40 seconds</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">open a web page</td><td class="na">–</td><td class="yes"><strong>Works</strong></td></tr>
+      <tr><th style="white-space:normal">ShareX<br><span class="sub small">22.5.0 · .NET · screenshots</span></th><td class="yes">Yes</td><td class="yes">Yes</td><td style="white-space:normal">capture a screen region and save it</td><td class="na">–</td><td class="yes"><strong>Works</strong></td></tr>
+      <tr><th style="white-space:normal">Anki<br><span class="sub small">26.09.4 · .msi · flashcards · “Application has crashed” at start</span></th><td class="yes">Yes</td><td class="no">No</td><td style="white-space:normal">–</td><td class="na">–</td><td class="no"><strong>No</strong></td></tr>
+      <tr><th style="white-space:normal">OBS Studio<br><span class="sub small">33.0.3 · screen recording · needs a Windows library (icuuc.dll) that Wine doesn’t have</span></th><td class="yes">Yes</td><td class="no">No</td><td style="white-space:normal">–</td><td class="na">–</td><td class="no"><strong>No</strong></td></tr>
+      <tr><th style="white-space:normal">HandBrake<br><span class="sub small">1.11.2 · video converter · asks for the .NET 10 Desktop Runtime</span></th><td class="yes">Yes</td><td class="no">No</td><td style="white-space:normal">–</td><td class="na">–</td><td class="no"><strong>No</strong></td></tr>
+      <tr><th style="white-space:normal">Zoom<br><span class="sub small">Workplace · video calls · no window opens</span></th><td class="yes">Yes</td><td class="no">No</td><td style="white-space:normal">–</td><td class="na">–</td><td class="no"><strong>No</strong></td></tr>
       <tr><th style="white-space:normal">Visual Studio Code ³<br><span class="sub small">1.147 · code editor</span></th><td class="yes">Yes</td><td class="no">No</td><td style="white-space:normal">–</td><td class="yes">Yes</td><td class="no"><strong>No</strong></td></tr>
       <tr><th style="white-space:normal">Obsidian ³<br><span class="sub small">1.15.1 · notes</span></th><td class="no">No</td><td class="na">–</td><td style="white-space:normal">–</td><td class="na">–</td><td class="no"><strong>No</strong></td></tr>
       <tr><th style="white-space:normal">FileZilla<br><span class="sub small">not tested yet · file transfer (FTP)</span></th><td class="na">–</td><td class="na">–</td><td style="white-space:normal">–</td><td class="na">–</td><td class="na">–</td></tr>
+      <tr><th style="white-space:normal">Calibre<br><span class="sub small">not tested yet · .msi · e-books</span></th><td class="na">–</td><td class="na">–</td><td style="white-space:normal">–</td><td class="na">–</td><td class="na">–</td></tr>
+      <tr><th style="white-space:normal">GOG Galaxy<br><span class="sub small">not tested yet · game launcher</span></th><td class="na">–</td><td class="na">–</td><td style="white-space:normal">–</td><td class="na">–</td><td class="na">–</td></tr>
+      <tr><th style="white-space:normal">Epic Games Launcher<br><span class="sub small">not tested yet · .msi · game launcher</span></th><td class="na">–</td><td class="na">–</td><td style="white-space:normal">–</td><td class="na">–</td><td class="na">–</td></tr>
     </tbody>
   </table></div>
-  <p>All programs that work also started again after restarting the computer, and their entries appear in the Simple OS menu like any other app. Their Open and Save windows show your own Documents, Downloads, Pictures, Music, Videos and Desktop.</p>
-  <p><strong>¹ There's a Simple OS version.</strong> GIMP, Inkscape, LibreOffice, VLC and Audacity also exist as normal Simple OS apps in the Software Center – they start faster and fit in better. SOS Bridge points you to them when you open their Windows installer; you can still continue with the Windows version.</p>
+  <p>All programs that work also started again after restarting the computer (ShareX is the one we haven't restarted yet), and their entries appear in the Simple OS menu like any other app. Their Open and Save windows show your own Documents, Downloads, Pictures, Music, Videos and Desktop.</p>
+  <p><strong>¹ There's a Simple OS version.</strong> GIMP, Inkscape, LibreOffice, VLC, Audacity and Firefox also exist as normal Simple OS apps in the Software Center – they start faster and fit in better. SOS Bridge points you to them when you open their Windows installer; you can still continue with the Windows version. The same goes for Thunderbird and ONLYOFFICE; we haven't tried their Windows versions. Anki is also in the Software Center.</p>
   <p><strong>² Python:</strong> uninstalling failed once in the test (error 0x80070643), most likely because the test had removed parts of it by hand before.</p>
   <p><strong>³ Electron apps</strong> (programs built on Chromium, such as Visual Studio Code and Obsidian) crash in Wine, or their installer doesn't finish. Use the Simple OS versions instead: <strong>VSCodium</strong> (Setup Wizard → Extras → Developer Tools, or the Software Center) is Visual Studio Code without Microsoft's tracking, and Obsidian is in the Software Center.</p>
 
@@ -93,7 +102,7 @@
     <li>Restart the computer and start it again.</li>
     <li>Uninstall it with its own uninstaller – the menu entry has to disappear too.</li>
   </ol>
-  <p>The test run is documented in issue <a href="https://github.com/FreakySneaky787/Simple-OS/issues/153">#153</a> (24 November 2026).</p>
+  <p>The first test run is documented in issue <a href="https://github.com/FreakySneaky787/Simple-OS/issues/153">#153</a> (24 November 2026); the second one (29 November 2026) added Firefox, ShareX, Anki, OBS Studio, HandBrake and Zoom and checked VLC and Audacity properly.</p>
 
   <h2 id="never">What never works</h2>
   <ul>

@@ -39,12 +39,12 @@
     <svg width="48" height="48" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="#fff" stroke-width="9"/><circle cx="20" cy="20" r="14" fill="none" stroke="#c8242c" stroke-width="9" stroke-dasharray="11 11"/><circle cx="20" cy="20" r="18.5" fill="none" stroke="#000" stroke-opacity=".2"/><circle cx="20" cy="20" r="9.5" fill="none" stroke="#000" stroke-opacity=".2"/></svg>
     <div>
       <h1>Simple OS</h1>
-      <p class="meta">Version 1.2.2.1 · released 17 December 2026 · GPL-3.0</p>
+      <p class="meta">Version 1.2.3 · released 19 December 2026 · GPL-3.0</p>
     </div>
   </div>
   <div class="actions">
     <a class="btn" href="download.html#simple-os">Download <span class="size">(1.5 GB)</span></a>
-    <a class="btn plain" href="https://github.com/FreakySneaky787/Simple-OS/releases/tag/v1.2.2.1">Release notes</a>
+    <a class="btn plain" href="https://github.com/FreakySneaky787/Simple-OS/releases/tag/v1.2.3">Release notes</a>
     <a class="btn plain" href="https://github.com/FreakySneaky787/Simple-OS">Source code</a>
     <a class="btn plain" href="hardware.html">Tested computers</a>
     <a class="btn plain" href="sos-bridge.html">Windows programs</a>
@@ -193,6 +193,7 @@
   <div class="scroll"><table>
     <thead><tr><th>Version</th><th>Date</th><th>Main changes</th></tr></thead>
     <tbody>
+      <tr><th>1.2.3</th><td class="num">19 Dec 2026</td><td>New ISO, cleanup release: updates no longer get stuck on one broken package source; a wrong Wi-Fi password no longer deletes the saved network; the computer always wakes up locked; “Files” is found in the Apps launcher; the installer in German and French is fixed; a tidier, faster core before the move to Debian 13. Known issue: shutting down can take up to 1½ minutes when a program doesn't close (<a href="https://github.com/FreakySneaky787/Simple-OS/issues/266">#266</a>, fixed in 1.2.4).</td></tr>
       <tr><th>1.2.2.1</th><td class="num">17 Dec 2026</td><td>New ISO, security update after another code review: no account can take over the computer through the lock before sleep any more (1.0.7 to 1.2.2 were affected, <a href="https://github.com/FreakySneaky787/Simple-OS/security/advisories/GHSA-579f-4xx5-rmmj">advisory</a>); two more ways around the lock screen are closed – Alt+SysRq+R and switching to another person's locked desktop (all versions up to 1.2.2, <a href="https://github.com/FreakySneaky787/Simple-OS/security/advisories/GHSA-h8vj-xf6h-2h2j">advisory</a>).</td></tr>
       <tr><th>1.2.2</th><td class="num">10 Dec 2026</td><td>New ISO, bug fixes: a calm restart without a window flashing up; Software Updates says honestly what happened and standard users can check for updates without a password; check boxes keep their look after switching light/dark; the search calculator with German and French numbers; camera photos stay in one folder; deleting an account right after sign-out; more words translated; SOS Bridge points the Windows installers of Anki, HandBrake, Calibre, GeoGebra and FileZilla to their Simple OS versions and says so when a Windows program can't open.</td></tr>
       <tr><th>1.2.1</th><td class="num">28 Nov 2026</td><td>New ISO, security update after a code review: the lock screen can no longer be left with Ctrl+Alt+F7 (all versions from 1.0 were affected, <a href="https://github.com/FreakySneaky787/Simple-OS/security/advisories/GHSA-m659-36m8-7jgr">advisory</a>); Debian's security updates always arrive, even when the Simple OS update server answers with an error.</td></tr>

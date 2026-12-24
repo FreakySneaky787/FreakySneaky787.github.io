@@ -40,9 +40,9 @@
     <p class="lead">I'm FreakySneaky, I live in Switzerland, and this is where my software lives. Most of my time goes into Simple OS. Everything is free, the code is on <a href="https://github.com/FreakySneaky787">GitHub</a>, and the <a href="roadmap.html">roadmap</a> says what's done and what isn't yet.</p>
 
     <div class="feature">
-      <h2><a href="simple-os.html">Simple OS</a><span class="ver">1.1.2</span></h2>
+      <h2><a href="simple-os.html">Simple OS</a><span class="ver">1.2</span></h2>
       <p>A Linux system based on Debian 12. On the first login it asks a few questions and sets itself up; after that it finds updates on its own and tells you when to restart.</p>
-      <div class="links"><a class="btn" href="download.html#simple-os">Download Simple OS</a><a href="simple-os.html">What it can do</a></div>
+      <div class="links"><a class="btn" href="download.html#simple-os">Download Simple OS</a><a href="simple-os.html">What it can do</a><a href="sos-bridge.html">Windows programs</a></div>
     </div>
   </div>
 
@@ -52,7 +52,7 @@
 <div class="wrap more-projects">
   <div class="side-project">
     <img src="organizer-icon.png" width="40" height="40" alt="">
-    <p><a href="organizer.html"><strong>Simple Organizer</strong></a> <span class="ver">3.6.1</span><br>
+    <p><a href="organizer.html"><strong>Simple Organizer</strong></a> <span class="ver">3.6.2</span><br>
     Sorts a messy folder like Downloads into sub-folders. It only moves files, never deletes them, and you can undo every run. Windows and Linux. <a href="download.html#organizer">Download</a></p>
   </div>
   <p class="also">And when I want to understand how a computer starts: <a href="yak.html">YAK</a>, a tiny x86-64 kernel in Rust that runs in QEMU.</p>
@@ -68,6 +68,54 @@
         <h3><span class="label yak">YAK</span>YAK 2.0.0</h3>
         <p>The complete course. “Build a kernel, chapter by chapter” now has 36 chapters: after the first boot, interrupts, memory, threads on every core, a SATA driver and FAT32 it goes on with programs in ring 3 (ELF files, files, a heap, processes, pipes, signals, threads), the network up to TCP, DHCP, DNS and HTTP, SMEP/SMAP and giving memory back, and ends with testing how a kernel fails. There are 37 exercises that a script checks, diagrams and a glossary. Each chapter is a complete project with its own tests, and all of them are built and tested on every change. The kernel itself is the one of 1.1.0, only the version number changed; the release comes with a ready-made ISO and disk image. Nobody besides the author has worked through chapters 21 to 36 yet, so feedback is welcome.</p>
         <a href="https://github.com/FreakySneaky787/yak-kernel/releases/tag/v2.0.0">Release notes</a>
+      </div>
+    </article>
+    <article>
+      <time class="date" datetime="2026-12-19"><span>Dec</span><b>19</b><span>2026</span></time>
+      <div>
+        <h3><span class="label os">Simple OS</span>Simple OS 1.2.3 – bug fixes and cleanup</h3>
+        <p>Updates no longer get stuck on one broken package source, a wrong Wi-Fi password no longer deletes the saved network, and the computer always wakes up locked. “Files” finds the file manager in the Apps launcher, and the installer in German and French is fixed. Inside, we went through Simple OS's own code three times and made it simpler and faster before the move to Debian 13. You get it through Software Updates. <strong>Known issue:</strong> if a program doesn't close – we saw it with SOS Bridge – shutting down can take up to 1½ minutes. Nothing is lost and the computer does switch off; close your programs first to skip the wait. The fix comes in 1.2.4.</p>
+        <a href="https://github.com/FreakySneaky787/Simple-OS/releases/tag/v1.2.3">Release notes</a> · <a href="https://github.com/FreakySneaky787/Simple-OS/issues/266">Known issue #266</a>
+      </div>
+    </article>
+    <article>
+      <time class="date" datetime="2026-12-17"><span>Dec</span><b>17</b><span>2026</span></time>
+      <div>
+        <h3><span class="label os">Simple OS</span>Simple OS 1.2.2.1 – security update</h3>
+        <p>An important security update, please install it. In another code review after 1.2.2 we found that any account on the computer – also a standard account – could take over the whole system through the lock before sleep (1.0.7 to 1.2.2), and two more ways around the lock screen: Alt+SysRq+R, and a second person switching to the locked desktop (all versions up to 1.2.2). 1.2.2.1 closes all three. Install it through Software Updates – no restart needed. Nobody has reported that the problems were used against anyone.
+        <a href="https://github.com/FreakySneaky787/Simple-OS/releases/tag/v1.2.2.1">Release notes</a> · <a href="https://github.com/FreakySneaky787/Simple-OS/security/advisories/GHSA-579f-4xx5-rmmj">Advisory 1</a> · <a href="https://github.com/FreakySneaky787/Simple-OS/security/advisories/GHSA-h8vj-xf6h-2h2j">Advisory 2</a>
+      </div>
+    </article>
+    <article>
+      <time class="date" datetime="2026-12-16"><span>Dec</span><b>16</b><span>2026</span></time>
+      <div>
+        <h3><span class="label org">Organizer</span>Simple Organizer 3.6.2</h3>
+        <p>A bug-fix update from a new code review. Your settings can no longer be lost when the settings file is locked for a moment or damaged, Undo leaves alone a file that was replaced after sorting, and you are told when a run could not be written to the history. In the background mode, messages come back after you restore the window, a warning is no longer replaced by a later success message, and the tray shows the right state. Start at login matches what Windows' Task Manager shows. Thanks to jay23606 for the Linux fix.</p>
+        <a href="https://github.com/FreakySneaky787/Simple-Organizer/releases/tag/v3.6.2">Release notes</a> · <a href="download.html#organizer">Download</a>
+      </div>
+    </article>
+    <article>
+      <time class="date" datetime="2026-12-10"><span>Dec</span><b>10</b><span>2026</span></time>
+      <div>
+        <h3><span class="label os">Simple OS</span>Simple OS 1.2.2 – bug fixes</h3>
+        <p>The rest of the fixes from our code review after 1.2: Software Updates says honestly what happened, standard users can check for updates without a password, restarting is calm – no window flashes up any more – and many small things work as they should. SOS Bridge was tested with more Windows programs: when one can't run, it points you to its Simple OS version or tells you plainly. Install it through Software Updates.</p>
+        <a href="https://github.com/FreakySneaky787/Simple-OS/releases/tag/v1.2.2">Release notes</a> · <a href="sos-bridge.html">Tested Windows programs</a>
+      </div>
+    </article>
+    <article>
+      <time class="date" datetime="2026-11-28"><span>Nov</span><b>28</b><span>2026</span></time>
+      <div>
+        <h3><span class="label os">Simple OS</span>Simple OS 1.2.1 – security update</h3>
+        <p>An important security update, please install it. In a full code review after 1.2 we found that Ctrl+Alt+F7 at the lock screen led back to the unlocked desktop without a password – in every version since 1.0. 1.2.1 closes it, and Debian's security updates now always arrive, even when the Simple OS update server answers with an error. Install it through Software Updates and restart once. Nobody has reported that the problem was used against anyone.</p>
+        <a href="https://github.com/FreakySneaky787/Simple-OS/releases/tag/v1.2.1">Release notes</a> · <a href="https://github.com/FreakySneaky787/Simple-OS/security/advisories/GHSA-m659-36m8-7jgr">Security advisory</a>
+      </div>
+    </article>
+    <article>
+      <time class="date" datetime="2026-11-28"><span>Nov</span><b>28</b><span>2026</span></time>
+      <div>
+        <h3><span class="label os">Simple OS</span>Simple OS 1.2</h3>
+        <p>The last feature release of 1.x, with a new ISO. Simple OS now speaks German and French: every window, menu and help page follows your language. A new Users page in Control Center adds people, changes passwords and pictures and turns on automatic sign-in. Double-click a Windows .exe or .msi and SOS Bridge runs it (<a href="sos-bridge.html">tested programs</a>). The Setup Wizard offers extras for gaming and developers, AppArmor protects your apps, and your accent color now reaches every button. Already on Simple OS? It comes through Software Updates.</p>
+        <a href="https://github.com/FreakySneaky787/Simple-OS/releases/tag/v1.2">Release notes</a>
       </div>
     </article>
     <article>
@@ -261,16 +309,15 @@
   <div class="box accent">
     <h3>Coming next</h3>
     <div class="item">
-      <strong>Simple OS 1.2</strong>
-      <span class="sub small">The last feature release of 1.x</span>
-      <p class="small" style="margin:4px 0 0">The Simple OS tools in your language, a page for user accounts and Windows programs with Bottles.</p>
-    </div>
-    <div class="item">
       <strong>Simple OS 2.0</strong>
       <span class="sub small">Planned for spring 2027</span>
       <p class="small" style="margin:4px 0 0">Moves to Debian 13 “Trixie”.</p>
     </div>
     <p class="small" style="margin:12px 0 0"><a href="roadmap.html">Full roadmap →</a></p>
+  </div>
+  <div class="box">
+    <h3>Windows programs</h3>
+    <p>Since 1.2, SOS Bridge runs many Windows programs: double-click the .exe. <a href="sos-bridge.html">See which programs work →</a></p>
   </div>
   <div class="box">
     <h3>Need help?</h3>
@@ -296,7 +343,7 @@
     <div><span class="mark" aria-hidden="true"><span class="s">S</span><span class="d">-</span><span class="p">P</span></span><br><strong>Simple-Project</strong><br>Open-source software from Switzerland.<br>&copy; 2026 FreakySneaky</div>
     <div><strong>Software</strong><ul><li><a href="simple-os.html">Simple OS</a></li><li><a href="organizer.html">Simple Organizer</a></li><li><a href="organizer-guide.html">Organizer guide</a></li><li><a href="yak.html">YAK</a></li><li><a href="download.html">Download</a></li></ul></div>
     <div><strong>Project</strong><ul><li><a href="roadmap.html">Roadmap</a></li><li><a href="contribute.html">Get involved</a></li><li><a href="about.html">About</a></li><li><a href="about.html#privacy">Privacy</a></li><li><a href="https://github.com/sponsors/FreakySneaky787">Sponsor</a></li></ul></div>
-    <div><strong>Support</strong><ul><li><a href="help.html">Help &amp; FAQ</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="help.html#report">Report a problem</a></li><li><a href="https://github.com/FreakySneaky787">GitHub</a></li></ul></div>
+    <div><strong>Support</strong><ul><li><a href="help.html">Help &amp; FAQ</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="sos-bridge.html">SOS Bridge apps</a></li><li><a href="help.html#report">Report a problem</a></li><li><a href="https://github.com/FreakySneaky787">GitHub</a></li></ul></div>
   </div>
   <p class="legal">Simple OS is based on Debian but is not an official Debian product and is not affiliated with the Debian project. Simple OS and YAK are licensed under the GPL-3.0, Simple Organizer under the MIT License.</p>
 </div></footer>

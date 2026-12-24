@@ -39,13 +39,13 @@
     <img src="organizer-icon.png" width="48" height="48" alt="">
     <div>
       <h1>Simple Organizer</h1>
-      <p class="meta">Version 3.6.1 · released 12 November 2026 · Windows 10/11 and Linux · MIT License</p>
+      <p class="meta">Version 3.6.2 · released 16 December 2026 · Windows 10/11 and Linux · MIT License</p>
     </div>
   </div>
   <div class="actions">
-    <a class="btn org" href="download.html#organizer">Download for Windows <span class="size">(14.0 MB)</span></a>
+    <a class="btn org" href="download.html#organizer">Download for Windows &amp; Linux</a>
     <a class="btn plain" href="organizer-guide.html">User guide</a>
-    <a class="btn plain" href="https://github.com/FreakySneaky787/Simple-Organizer/releases/tag/v3.6.1">Release notes</a>
+    <a class="btn plain" href="https://github.com/FreakySneaky787/Simple-Organizer/releases/tag/v3.6.2">Release notes</a>
     <a class="btn plain" href="https://github.com/FreakySneaky787/Simple-Organizer">Source code</a>
   </div>
 </div></div>
@@ -150,15 +150,15 @@
   <h2 id="install">Installation</h2>
   <h3>Windows 10 and 11</h3>
   <ol>
-    <li><a href="download.html#organizer">Download</a> <code>simple_organizer_windows_v3.6.1.zip</code>.</li>
+    <li><a href="download.html#organizer">Download</a> <code>simple_organizer_windows_v3.6.2.zip</code>.</li>
     <li>Extract the ZIP file.</li>
     <li>Start <code>simple_organizer.exe</code>.</li>
   </ol>
   <div class="note"><p>The program isn't code-signed yet, so Windows SmartScreen may show a warning. Right-click the file, open <strong>Properties</strong> and tick <strong>Unblock</strong>.</p></div>
 
   <h3>Linux</h3>
-  <p><strong>Debian 12+, Ubuntu 22.04+:</strong> <a href="https://github.com/FreakySneaky787/Simple-Organizer/releases/download/v3.6.1/simple-organizer_3.6.1_all.deb">download the package</a> and install it. Simple Organizer then appears in the app menu. It works on Simple OS too.</p>
-  <pre>sudo apt install ./simple-organizer_3.6.1_all.deb</pre>
+  <p><strong>Debian 12+, Ubuntu 22.04+:</strong> <a href="https://github.com/FreakySneaky787/Simple-Organizer/releases/download/v3.6.2/simple-organizer_3.6.2_all.deb">download the package</a> and install it. Simple Organizer then appears in the app menu. It works on Simple OS too.</p>
+  <pre>sudo apt install ./simple-organizer_3.6.2_all.deb</pre>
   <p>The tray icon needs <code>python3-pystray</code>, which the package installs with its recommended packages. On GNOME the tray also needs the <em>AppIndicator</em> extension, which Ubuntu already has. Without a tray, closing the window minimises it instead.</p>
   <p><strong>Other distributions:</strong> you need Python 3.11 or newer with Tkinter (for the tray icon also <code>pystray</code> and <code>Pillow</code>).</p>
   <pre># Fedora / Bazzite
@@ -182,6 +182,7 @@ python3 main.py</pre>
   <div class="scroll"><table>
     <thead><tr><th>Version</th><th>Date</th><th>Main changes</th></tr></thead>
     <tbody>
+      <tr><th>3.6.2</th><td class="num">16 Dec 2026</td><td>14 fixes: settings are no longer replaced by defaults when the file is locked or damaged; you are told when a run cannot be written to the history; Undo leaves a replaced file alone; a rule change during Trash or Commit and a late Cancel no longer lead to the wrong moves; messages come back after restoring the window without a tray; the tray check mark and Organize now say the right thing; start at login matches Task Manager; Linux paths with % (thanks to jay23606).</td></tr>
       <tr><th>3.6.1</th><td class="num">12 Nov 2026</td><td>7 fixes for the background mode: the tray menu works on Linux (GNOME, Simple OS); messages appear as system notifications while the window is hidden, and a hidden error no longer stops Auto-organize; Quit with a dialog open, the Cancel message and start at login fixed; faster scans with many sorted files.</td></tr>
       <tr><th>3.6.0</th><td class="num">5 Nov 2026</td><td>Last feature update: keep running in the system tray when the window is closed; start at login on Windows and Linux; Cancel button for scans and sorting; folders left empty are removed (and restored by Undo); new files are compared with files you already sorted to find copies.</td></tr>
       <tr><th>3.5.3</th><td class="num">2 Nov 2026</td><td>5 fixes: Don't move is kept per folder; automatic runs keep the selected tab and don't replace a scan you are looking at; a file named like a nested rule target is restored correctly; undo keeps the name of a file like <code>others</code> on Windows; the history shows the year of older runs.</td></tr>
@@ -210,7 +211,7 @@ python3 main.py</pre>
     <div><span class="mark" aria-hidden="true"><span class="s">S</span><span class="d">-</span><span class="p">P</span></span><br><strong>Simple-Project</strong><br>Open-source software from Switzerland.<br>&copy; 2026 FreakySneaky</div>
     <div><strong>Software</strong><ul><li><a href="simple-os.html">Simple OS</a></li><li><a href="organizer.html">Simple Organizer</a></li><li><a href="organizer-guide.html">Organizer guide</a></li><li><a href="yak.html">YAK</a></li><li><a href="download.html">Download</a></li></ul></div>
     <div><strong>Project</strong><ul><li><a href="roadmap.html">Roadmap</a></li><li><a href="contribute.html">Get involved</a></li><li><a href="about.html">About</a></li><li><a href="about.html#privacy">Privacy</a></li><li><a href="https://github.com/sponsors/FreakySneaky787">Sponsor</a></li></ul></div>
-    <div><strong>Support</strong><ul><li><a href="help.html">Help &amp; FAQ</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="help.html#report">Report a problem</a></li><li><a href="https://github.com/FreakySneaky787">GitHub</a></li></ul></div>
+    <div><strong>Support</strong><ul><li><a href="help.html">Help &amp; FAQ</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="sos-bridge.html">SOS Bridge apps</a></li><li><a href="help.html#report">Report a problem</a></li><li><a href="https://github.com/FreakySneaky787">GitHub</a></li></ul></div>
   </div>
   <p class="legal">Simple OS is based on Debian but is not an official Debian product and is not affiliated with the Debian project. Simple OS and YAK are licensed under the GPL-3.0, Simple Organizer under the MIT License.</p>
 </div></footer>
